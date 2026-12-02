@@ -1,0 +1,6 @@
+{
+  "name": "Dainik Jahan — দৈনিক জাহান",
+  "description": "দৈনিক জাহান — ৫০ বছরের ঐতিহ্যবাহী প্রথম শ্রেণীর জাতীয় সংবাদপত্র। জাতীয়, আন্তর্জাতিক, রাজনীতি, অর্থনীতি, খেলাধুলা, প্রযুক্তি ও ময়মনসিংহের বিশ্বস্ত সংবাদ পোর্টাল।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

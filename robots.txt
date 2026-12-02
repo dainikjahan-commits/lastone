@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /?desk=1
+Sitemap: https://dainikjahan.vercel.app/sitemap.xml
+Sitemap: https://dainikjahan.vercel.app/news-sitemap.xml
